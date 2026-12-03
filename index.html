@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rodrigo Fonseca dos Reis Motta | Estudante de Engenharia de Software</title>
+  <meta name="description" content="Portfólio de Rodrigo Fonseca dos Reis Motta, estudante de Engenharia de Software na UNDB, em São Luís. Em busca de estágio.">
+  <meta name="theme-color" content="#1f3657">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===== MENU ===== -->
+  <header class="topo">
+    <nav class="nav container" aria-label="Menu principal">
+      <a class="logo" href="#inicio">RFRM</a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-links">
+        Menu
+      </button>
+      <ul class="menu-links" id="menu-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#aprendendo">Aprendendo</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===== INÍCIO ===== -->
+    <section class="inicio" id="inicio">
+      <div class="container">
+        <p class="selo">Em busca de estágio</p>
+        <h1>Rodrigo Fonseca dos Reis Motta</h1>
+        <p class="subtitulo">Estudante de Engenharia de Software · UNDB · São Luís, MA</p>
+        <p class="interesse">Interesse em <strong>cibersegurança</strong></p>
+        <div class="botoes">
+          <a class="botao botao-principal" href="#projetos">Ver projetos</a>
+          <a class="botao botao-secundario" href="#contato">Contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE MIM ===== -->
+    <section class="secao" id="sobre">
+      <div class="container estreito">
+        <h2>Sobre mim</h2>
+        <p>
+          Sou estudante de Engenharia de Software na UNDB, em São Luís. Sempre gostei de
+          raciocínio lógico, de linguagens de programação e de acompanhar inovações
+          tecnológicas. Escolhi a engenharia de software porque vejo na tecnologia uma área
+          que cresce rápido e onde posso desenvolver essas habilidades.
+        </p>
+        <p>
+          Já sei Python, mas ainda estou aprofundando meu domínio da linguagem.
+          A cibersegurança é uma área que quero aprender e na qual pretendo me especializar.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section class="secao secao-clara" id="projetos">
+      <div class="container">
+        <h2>Projetos</h2>
+
+        <div class="projetos">
+
+          <!-- Projeto 1: Chega Lá -->
+          <article class="card">
+            <img src="img/chega-la.jpg" width="800" height="600" loading="lazy"
+                 alt="Tela do Chega Lá: mapa de São Luís dividido em zonas, com as áreas prioritárias marcadas e um resumo com números do Censo 2022.">
+            <div class="card-corpo">
+              <h3>Chega Lá: mobilidade acessível em São Luís</h3>
+              <p class="card-contexto">
+                I Hackathon São Luís do Futuro (UNDB + Prefeitura de São Luís) ·
+                desafio "São Luís Inclusiva em Dados" · equipe de 3 pessoas · nov/2026
+              </p>
+              <p>
+                Mapa interativo que cruza onde vivem as pessoas com deficiência com a
+                estrutura das ruas (rampas, calçadas e pontos de ônibus) para apontar os
+                bairros que mais precisam de atenção. O município foi dividido em 250 zonas,
+                67 delas marcadas como prioritárias. A população também pode relatar
+                barreiras pelo próprio site.
+              </p>
+              <p class="destaque">Só <strong>6,1%</strong> dos trechos de rua de São Luís têm rampa (Censo 2022, IBGE).</p>
+              <p>
+                <strong>Minha parte:</strong> coleta e tratamento dos dados públicos
+                (Censo 2022 do IBGE, SIDRA e mapas do INCID) e participação nas decisões de
+                como o site iria ficar: o que mostrar na tela, como destacar os bairros
+                prioritários e quais campos teria o formulário de relatos. O desenvolvimento
+                do site foi feito por outro integrante da equipe.
+              </p>
+              <ul class="tags" aria-label="Tecnologias e fontes">
+                <li>Dados abertos</li><li>IBGE / SIDRA</li><li>GeoJSON</li>
+                <li>React</li><li>Leaflet</li><li>Vercel</li>
+              </ul>
+              <div class="card-links">
+                <a class="botao botao-principal" href="https://radar-acessibilidade.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 2: Detetives em Ação -->
+          <article class="card">
+            <img src="img/detetives.jpg" width="800" height="600" loading="lazy"
+                 alt="Tela inicial do Detetives em Ação: um menino detetive com lupa e o mapa de casos com seis fases.">
+            <div class="card-corpo">
+              <h3>Detetives em Ação</h3>
+              <p class="card-contexto">Jogo educativo · crianças de 8 a 10 anos</p>
+              <p>
+                Jogo em que a criança vira detetive e resolve casos usando lógica de
+                programação. São 6 fases liberadas em sequência, cada uma com um conceito:
+                SE, SENÃO, E, OU, SENÃO SE e, no último caso, todos combinados. O progresso
+                fica salvo no navegador, e há uma opção para professores liberarem todas
+                as fases.
+              </p>
+              <p>
+                Feito com HTML, CSS e JavaScript puros, sem frameworks, e um script em
+                Python que gera a página final. Publicado na Vercel.
+                Desenvolvido com apoio do Claude (IA).
+              </p>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Vercel</li>
+              </ul>
+              <div class="card-links">
+                <a class="botao botao-principal" href="https://detetives-em-acao.vercel.app/" target="_blank" rel="noopener noreferrer">Jogar agora</a>
+                <a class="botao botao-secundario" href="https://github.com/rodrigofonsecamotta/detetives-em-acao" target="_blank" rel="noopener noreferrer">Ver código</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== APRENDENDO AGORA ===== -->
+    <section class="secao" id="aprendendo">
+      <div class="container">
+        <h2>Aprendendo agora</h2>
+        <ul class="aprendizados">
+          <li>
+            <h3>Python</h3>
+            <p>Minha linguagem principal. Já sei o básico e estou aprofundando o domínio da linguagem.</p>
+          </li>
+          <li>
+            <h3>Git e GitHub</h3>
+            <p>Versionamento de código e publicação dos meus projetos.</p>
+          </li>
+          <li>
+            <h3>HTML, CSS e JavaScript</h3>
+            <p>Base da web, usada no Detetives em Ação e neste portfólio.</p>
+          </li>
+          <li class="proximo">
+            <h3>Próximo passo: cibersegurança</h3>
+            <p>Área em que quero me especializar.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="secao contato" id="contato">
+      <div class="container estreito">
+        <h2>Contato</h2>
+        <p>Estou em busca de estágio. Se quiser conversar, me chame:</p>
+        <ul class="contatos">
+          <li><a href="mailto:rodrigofonsecamotta9@gmail.com">rodrigofonsecamotta9@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/rodrigo-fonseca-motta-1a1179454/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/rodrigofonsecamotta" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>© <span id="ano">2026</span> Rodrigo Fonseca dos Reis Motta</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
