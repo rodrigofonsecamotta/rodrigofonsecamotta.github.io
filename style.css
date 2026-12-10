@@ -104,7 +104,7 @@ a { color: var(--azul); }
 /* ===== Projetos ===== */
 .projetos { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
 /* Com um projeto só, o card fica sozinho e centralizado */
-.projetos:has(> .card:only-child) { grid-template-columns: minmax(0, 720px); justify-content: center; }
+.projetos.projeto-unico { grid-template-columns: minmax(0, 720px); justify-content: center; }
 .card {
   background: #fff; border: 1px solid var(--borda); border-radius: var(--raio);
   overflow: hidden; display: flex; flex-direction: column;
@@ -139,7 +139,7 @@ a { color: var(--azul); }
 }
 /* Setinha entre uma etapa e a próxima */
 .aprendizados li:not(:last-child)::after {
-  content: "→" / ""; position: absolute; left: 100%; top: 50%; width: 3.5rem;
+  content: "→"; content: "→" / ""; position: absolute; left: 100%; top: 50%; width: 3.5rem;
   transform: translateY(-50%); text-align: center;
   font-size: 2rem; line-height: 1; font-weight: 700; color: var(--azul);
 }
@@ -162,10 +162,10 @@ a { color: var(--azul); }
 
 /* ===== Celular ===== */
 @media (max-width: 720px) {
-  .projetos { grid-template-columns: 1fr; }
+  .projetos, .projetos.projeto-unico { grid-template-columns: 1fr; }
   .aprendizados { flex-direction: column; }
   .aprendizados li:not(:last-child)::after {
-    content: "↓" / ""; left: 0; top: 100%; width: 100%; transform: none; line-height: 3.5rem;
+    content: "↓"; content: "↓" / ""; left: 0; top: 100%; width: 100%; transform: none; line-height: 3.5rem;
   }
   .inicio { padding: 4rem 0 3.5rem; }
   .secao { padding: 3.25rem 0; }
