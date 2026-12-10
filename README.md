@@ -6,7 +6,6 @@ Portfólio pessoal de Rodrigo Fonseca dos Reis Motta, estudante de Engenharia de
 
 ## Projetos em destaque
 - **Chega Lá:** mapa de mobilidade acessível em São Luís (Hackathon São Luís do Futuro)
-- **Detetives em Ação:** jogo educativo de lógica de programação para crianças
 
 ## Como é feito
 Site estático em **HTML, CSS e JavaScript puros**, sem frameworks, publicado com **GitHub Pages**.

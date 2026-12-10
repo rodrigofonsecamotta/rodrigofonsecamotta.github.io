@@ -1,6 +1,6 @@
 /* ===== Cores e medidas (mude aqui para trocar o visual do site todo) ===== */
 :root {
-  --azul: #1f3657;        /* cor principal (mesma do Detetives em Ação) */
+  --azul: #1f3657;        /* cor principal */
   --azul-escuro: #14243b;
   --azul-claro: #e8eef6;
   --destaque: #f2b63d;    /* amarelo dos botões e detalhes */
@@ -103,6 +103,8 @@ a { color: var(--azul); }
 
 /* ===== Projetos ===== */
 .projetos { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+/* Com um projeto só, o card fica sozinho e centralizado */
+.projetos:has(> .card:only-child) { grid-template-columns: minmax(0, 720px); justify-content: center; }
 .card {
   background: #fff; border: 1px solid var(--borda); border-radius: var(--raio);
   overflow: hidden; display: flex; flex-direction: column;
@@ -128,15 +130,21 @@ a { color: var(--azul); }
 /* ===== Aprendendo agora ===== */
 .aprendizados {
   list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem;
+  display: flex; gap: 3.5rem;
 }
 .aprendizados li {
   border: 1px solid var(--borda); border-radius: var(--raio); padding: 1.25rem;
   border-top: 4px solid var(--azul);
+  flex: 1; position: relative;
+}
+/* Setinha entre uma etapa e a próxima */
+.aprendizados li:not(:last-child)::after {
+  content: "→" / ""; position: absolute; left: 100%; top: 50%; width: 3.5rem;
+  transform: translateY(-50%); text-align: center;
+  font-size: 2rem; line-height: 1; font-weight: 700; color: var(--azul);
 }
 .aprendizados h3 { margin: 0 0 .4rem; font-size: 1.1rem; color: var(--azul); }
 .aprendizados p { margin: 0; color: var(--texto-suave); }
-.aprendizados .proximo { border-top-color: var(--destaque); background: #fffaf0; }
 
 /* ===== Contato ===== */
 .contato { background: var(--azul); color: #fff; }
@@ -155,6 +163,10 @@ a { color: var(--azul); }
 /* ===== Celular ===== */
 @media (max-width: 720px) {
   .projetos { grid-template-columns: 1fr; }
+  .aprendizados { flex-direction: column; }
+  .aprendizados li:not(:last-child)::after {
+    content: "↓" / ""; left: 0; top: 100%; width: 100%; transform: none; line-height: 3.5rem;
+  }
   .inicio { padding: 4rem 0 3.5rem; }
   .secao { padding: 3.25rem 0; }
 

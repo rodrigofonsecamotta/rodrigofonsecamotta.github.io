@@ -51,4 +51,4 @@ Sempre que mudar algo:
 
 ## Depois de publicar
 - Coloque o link `rodrigofonsecamotta.github.io` no seu **LinkedIn** (seção "Sobre" ou "Destaques") e no **currículo**.
-- No seu perfil do GitHub, **fixe** (Pin) os repositórios do portfólio e do Detetives em Ação.
+- No seu perfil do GitHub, **fixe** (Pin) o repositório do portfólio.
